@@ -1,2 +1,17 @@
-# Reverse-Control-Maze-Game
-Reverse Control Maze Game is a unique Flutter-based logic game that challenges the player’s strategy and adaptability. The goal is to navigate a player icon through a 5×5 grid to reach a target, but with a twist – the controls can reverse randomly, adding an extra layer of difficulty and requiring logical thinking.
+# game
+
+A new Flutter project.
+
+## Getting Started
+
+This project is a starting point for a Flutter application.
+
+A few resources to get you started if this is your first Flutter project:
+
+- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
+- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
